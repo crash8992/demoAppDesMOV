@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/blanco"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/tvDialogTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Recuperar Contraseña"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#000000"/>
+
+    <TextView
+        android:id="@+id/tvDialogSubtitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ingresa tu email para enviar el código de verificación"
+        android:textSize="14sp"
+        android:textColor="@color/gris_texto"
+        android:gravity="center"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etDialogInput"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="20dp"
+        android:hint="Correo Electrónico"
+        android:paddingStart="16dp"
+        android:background="@drawable/shape_input"
+        android:inputType="textEmailAddress"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnDialogAccion"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="20dp"
+        android:text="Enviar Código"
+        android:background="@drawable/shape_boton_solido"
+        android:textColor="@color/blanco"
+        android:textAllCaps="false"/>
+</LinearLayout>

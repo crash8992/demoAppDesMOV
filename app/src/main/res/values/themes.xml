@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Demoapp02" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/azul_primario</item>
+        <item name="colorPrimaryDark">@color/azul_primario</item>
+        <item name="colorAccent">@color/azul_primario</item>
+    </style>
+</resources>
